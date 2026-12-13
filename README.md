@@ -9,7 +9,7 @@ Future updates will include automatic patching and more intuitive editing tools,
 
 ## Save Format
 
-The save format is quite simple: each save file is a .tsv (tab-separated values) file compressed with GZIP.
+The save format is quite simple: each save file is a[YoutubersSavedDataFile.tsv](https://github.com/user-attachments/files/36275687/YoutubersSavedDataFile.tsv) (tab-separated values) file compressed with GZIP.
 
 ## How to Use
 
